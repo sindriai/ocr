@@ -1,0 +1,12 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Data: source PDFs and generated output
+input/
+output/
+processed/
+
+# macOS
+.DS_Store
